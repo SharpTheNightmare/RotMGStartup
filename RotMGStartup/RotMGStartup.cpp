@@ -107,6 +107,7 @@ int main(int argc, char* argv[]) {
             }
             else {
                 std::string absolutePath = std::filesystem::absolute(tomatoPath).string();
+				std::cout << "Launching Tomato..." << std::endl;
                 StartProcess(absolutePath);
                 anyToolLaunched = true;
             }
@@ -138,6 +139,7 @@ int main(int argc, char* argv[]) {
                 }
                 else {
                     std::string absolutePath = std::filesystem::absolute(toolPath).string();
+					std::cout << "Launching " << toolName << "..." << std::endl;
                     StartProcess(absolutePath);
                     anyToolLaunched = true;
                 }
