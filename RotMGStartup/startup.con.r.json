@@ -1,0 +1,10 @@
+{
+  "tool1Path": "",
+  "tool1Name": "",
+  "tool2Path": "",
+  "tool2Name": "",
+  "tomatoPath": "",
+  "useTool1Tool": false,
+  "useTool2Tool": false,
+  "useTomato": false
+}
